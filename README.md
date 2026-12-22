@@ -1,2 +1,2 @@
 ## Checks
-- Full check: 13 Dec 2026 (next due 13 Jun 2027)
+- Full check: 22 Dec 2026 (next due 22 Jun 2027)
